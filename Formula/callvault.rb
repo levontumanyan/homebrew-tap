@@ -1,8 +1,8 @@
 class Callvault < Formula
   desc "Searchable, diarized, auto-backed-up archive for iPhone call recordings"
   homepage "https://github.com/levontumanyan/callvault"
-  url "https://github.com/levontumanyan/callvault/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "67490ef9d8461ccf059210349031e4f7bd68ea62149a12a04b5deb4ac211ec34"
+  url "https://github.com/levontumanyan/callvault/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2662d26908d56f963b467ce3adb602f898c0c99ab7063729ef9c0e4bfb520f51"
   license "MIT"
 
   depends_on macos: :sonoma
